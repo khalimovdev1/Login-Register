@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Register / KHALIMOV | DEV</title>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Link FontAwsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <form>
+            <!-- Subtitle -->
+            <h1 class="subtitle">Register</h1>
+
+            <!-- First Name -->
+            <div class="input_box">
+                <input class="f_name all_inp" type="text" placeholder="First Name" required>
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+            <!-- Last Name -->
+            <div class="input_box">
+                <input class="l_name all_inp" type="text" placeholder="Last Name" required>
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+            <!-- E-mail -->
+            <div class="input_box">
+                <input class="email_inp all_inp" type="email" placeholder="Email Address" required>
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="input_box">
+                <input class="num_inp all_inp" type="tel" placeholder="Phone Number" required>
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <!-- Password -->
+            <div class="input_box">
+                <input class="all_inp" id="pass_inp" type="password" placeholder="Create Password" required>
+                <i onclick="showPassword()" class="fa-solid fa-eye-slash toggle_password"></i>
+                <!-- <i class="fa-solid fa-eye"></i> -->
+            </div>
+
+            <!-- Submit btn -->
+            <button class="form_btn" type="submit">Create Account</button>
+
+            <!-- Login Link -->
+            <div class="login_link">
+                <p>
+                     Already have an account? 
+                    <a href="index.html">Log in</a>
+                </p>
+            </div>
+        </form>
+    </div>
+
+
+
+    <!-- JS file -->
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
